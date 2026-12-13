@@ -1,6 +1,6 @@
 # 🗺️ Base Nav & Creator Studio
 
-Base Nav is MyBase's live driving map, community reporting system, and spatial event builder. It combines real-time turn-by-turn navigation, hands-free Buddy voice dictation, live community pins, and Creator Studio in one clean dark interface.
+Base Nav is MyBase's live driving map, community reporting system, and spatial event builder. It combines real-time turn-by-turn navigation, hands-free Buddy voice dictation, live community pins, and Creator Studio in one dark, distraction-free interface.
 
 ---
 
@@ -10,6 +10,7 @@ When you enter a destination or tap a place on the map, Base Nav switches into a
 
 - **Zoomed-Out Preview First**: Searching or dictating a place opens a zoomed-out location card with its real street address, distance, and Street View preview before you start routing.
 - **Balanced Driving HUD**: Your live vehicle speed and the posted speed limit sit stacked on the left, aligned at eye level with the Report and Recenter controls on the right.
+- **Automatic Event Detection**: When your directions lead to an active in-app MyBase event, Base Nav automatically detects the event and reveals its published Creator Studio layout on the map.
 - **Clean Focus**: The Creator Studio hammer button automatically hides while directions or place cards are active so the map stays uncluttered.
 - **Explore & Activity Drawer**: Pull up the bottom drawer anytime to browse nearby meets, events, rides, and saved places.
 
@@ -22,12 +23,13 @@ Tap the **Report** button to open the pin tray. Base Nav supports two fast ways 
 1. **Tap a category** to open its specific sub-pin options (for Police, Hazard, Traffic, Weather, and Crash) or Roadside Help.
 2. **Hold and drag** any primary pin out of the tray onto the exact spot on the map, then release to drop it with a precision drop line.
 
-### Primary Map Pins
+### All Primary Map Pins
 
 | Pin | Name | What It Marks |
 | :---: | :--- | :--- |
 | <img src="../.gitbook/assets/pins/police.png" width="44" /> | **Police** | Active law enforcement spotted on or near the road. |
 | <img src="../.gitbook/assets/pins/hazard.png" width="44" /> | **Hazard** | Road obstacles, debris, or sudden dangers ahead. |
+| <img src="../.gitbook/assets/pins/scrape_hazard.png" width="44" /> | **Scrape Hazard** | Steep driveway, deep dip, speed bump, or lip that can scrape lowered vehicles. |
 | <img src="../.gitbook/assets/pins/traffic.png" width="44" /> | **Traffic** | Slowdowns, heavy congestion, or gridlock. |
 | <img src="../.gitbook/assets/pins/crash.png" width="44" /> | **Crash** | Minor or major collisions affecting traffic flow. |
 | <img src="../.gitbook/assets/pins/blocked_lane.png" width="44" /> | **Blocked Lane** | Stalled vehicle, cones, or obstruction blocking a lane. |
@@ -35,14 +37,17 @@ Tap the **Report** button to open the pin tray. Base Nav supports two fast ways 
 | <img src="../.gitbook/assets/pins/bad_weather.png" width="44" /> | **Bad Weather** | Storms, flooding, fog, or icy road conditions. |
 | <img src="../.gitbook/assets/pins/animal.png" width="44" /> | **Animal** | Wildlife or animals spotted on or crossing the road. |
 | <img src="../.gitbook/assets/pins/roadside_help.png" width="44" /> | **Roadside Help** | Driver requesting tow help, mechanic info, or nearby community support. |
-| <img src="../.gitbook/assets/pins/flock_cams.png" width="44" /> | **Flock / ALPR Camera** | Fixed traffic or license-plate reader camera. |
+| <img src="../.gitbook/assets/pins/gas_prices.png" width="44" /> | **Gas Prices** | Live community-reported fuel station pricing (91/93/E85/Diesel). |
+| <img src="../.gitbook/assets/pins/flock_cams.png" width="44" /> | **Flock / ALPR Camera** | Active fixed traffic or license-plate reader camera. |
+| <img src="../.gitbook/assets/pins/flock_cams_muted.png" width="44" /> | **Muted Flock Camera** | Dimmed or muted ALPR camera marker when camera alerts are silenced. |
 | <img src="../.gitbook/assets/pins/meet.png" width="44" /> | **Car Meet / Event** | Active community meet, cruise, or crew event. |
+| <img src="../.gitbook/assets/pins/technical_error.png" width="44" /> | **Map Issue** | Report a missing road, incorrect turn, or map data error. |
 
 ---
 
 ### Sub-Pin Extensions (Tap to Expand)
 
-Tapping **Police**, **Hazard**, **Traffic**, or **Bad Weather** opens concise sub-pins with their own distinct map artwork:
+Tapping **Police**, **Hazard**, **Traffic**, or **Bad Weather** opens sub-pins with their own distinct borderless 3D artwork:
 
 #### Police
 | Pin | Sub-Type | Description |
@@ -103,7 +108,7 @@ Base Nav displays nearby active MyBase drivers anonymously on the map with vehic
 
 | Icon | Vehicle Category |
 | :---: | :--- |
-| Equipped MotoPal Buddy | **Cars & Trucks** |
+| <img src="../.gitbook/assets/pins/driver_cruiser.png" width="40" /> | **Cars & Trucks** (also displays your equipped MotoPal Buddy) |
 | <img src="../.gitbook/assets/pins/driver_apex.png" width="40" /> | **Motorcycles** |
 | <img src="../.gitbook/assets/pins/driver_atv.png" width="40" /> | **ATVs & Off-Road** |
 | <img src="../.gitbook/assets/pins/driver_watercraft.png" width="40" /> | **Boats & Jet Skis** (only displayed on verified bodies of water) |
@@ -118,25 +123,21 @@ Your equipped MotoPal Buddy is built directly into the Base Nav search bar:
 
 - **Voice Search & Navigation**: Tap Buddy and say a destination, business, or address to preview it on the map.
 - **Live Map Pin Awareness**: Ask Buddy *"What pins are around me?"* or *"Any speed traps ahead?"* and Buddy reads every active pin, distance, and user note on the map.
-- **Hands-Free Pin Dropping & Notes**: Tell Buddy to drop any pin with a spoken note, including directional keywords:
-  - *"Drop a police pin on the other side note hiding behind the overpass"*
-  - *"Report a deep pothole in the right lane"*
-  - *"Report standstill traffic ahead"*
-  - While any pin card is open, say *"Add note..."* to attach a new note directly to that pin.
+- **Hands-Free Pin Dropping with Notes**: Say *"Drop a hidden police pin by the overpass"* or *"Report standstill traffic on the bridge"* and Buddy automatically drops the right sub-pin and attaches your spoken detail as a pin note.
 
 ---
 
-## Creator Studio
+## 🛠️ Creator Studio
 
-Tap the **Hammer** button on Base Nav to open **Creator Studio**, MyBase's spatial map builder for car meets, cruise routes, and venue staging.
+Creator Studio is MyBase's built-in spatial event designer inside Base Nav. Tap the **Hammer** button on Base Nav to enter the Studio canvas (*"Map out anything. You are in control."*).
 
 ### What You Can Build
-- **Staging Zones & Polygons**: Mark VIP parking, spectator areas, vendor rows, and show-car zones.
-- **Custom Routes & Checkpoints**: Draw cruise paths, arrival lanes, and exit routes.
-- **Labels, Entrances & Barriers**: Place clean map markers so attendees know exactly where to pull in.
+- **Event & Meet Zones**: Draw custom parking lots, VIP show grids, staging lanes, vendor rows, spectator areas, and drift/track boundaries directly on top of the live satellite or dark map.
+- **Cruise Routes & Checkpoints**: Plot multi-stop scenic routes, canyon runs, rally legs, and regroup checkpoints with labeled markers.
+- **Custom Map Markers**: Place labeled pins for entrances, exits, photography spots, food trucks, fuel stops, and safety marshals.
+- **Tap to Preview, Tap Again to Enter**: Preview your saved blueprints on the map before jumping back into full editing mode.
 
-### Build Slots, Sharing & Event Push
-- **Build Slots**: Save multiple layouts across slots. Tap a slot once to preview it, and tap again to enter editing mode.
-- **Share Builds**: Share a deep link to any build slot so friends or crew admins can copy it to their own slot or preview it in Base Nav.
-- **Push to Event**: Crew founders, admins, and event creators can map out a venue directly from an event page and push the finished layout live to that event.
-- **Smart Base Nav Visibility**: Personal Creator Studio marks stay hidden during everyday driving. They only appear when you are inside Creator Studio, previewing a shared build, or viewing/navigating to an in-app event that has a pushed venue layout.
+### Privacy & Publishing to Live Events
+- **Scoped Visibility**: Creator Studio marks stay strictly inside Creator Studio while you design. They never clutter normal everyday Base Nav driving.
+- **Push to an Event**: Publish your finished layout directly to a MyBase Meet or Crew Event.
+- **Automatic Event Reveal**: When any driver opens that event or sets Base Nav directions to the event's location, MyBase automatically detects the event and overlays your Creator Studio zones, parking layout, and checkpoints on their map.

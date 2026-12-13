@@ -1,45 +1,50 @@
-# 📈 XP, Levels & Achievement Badges
+# 📈 Progression, Prestige, Badges & The Dex
 
-MyBase features a comprehensive gamification and progression ecosystem that rewards authentic building, mechanical documentation, and community participation.
-
----
-
-## ⚡ Earning Experience Points (XP)
-
-XP is awarded through positive platform milestones:
-
-| Action | XP Reward | Dynamic Island Toast |
-|---|---|---|
-| 🚗 **Mint New Verified Vehicle** | **+250 XP** | `XP_GAIN` Banner |
-| 🔧 **Log Verified Mod (with Photo/Receipt)** | **+100 XP** | `XP_GAIN` Banner |
-| 📈 **Upload Verified Dyno Sheet** | **+200 XP** | `ACHIEVEMENT` Alert |
-| 👥 **Found or Join a Car Crew** | **+150 XP** | `XP_GAIN` Banner |
-| 🎯 **Complete Daily Crew Challenge** | **+75 XP** | `XP_GAIN` Banner |
-| 🔥 **Daily App Login Streak** | **+25 XP / Day** | `SYSTEM` Alert |
-| 💬 **Helpful Build Transformation Post** | **+50 XP** | `XP_GAIN` Banner |
+MyBase tracks your journey as a builder, driver, and collector through **Base Level**, **Prestige Ranks**, **GPI (Garage Power Index)**, **Achievement Badges**, and **The Dex**.
 
 ---
 
-## 🎖️ User Levels (1 to 10)
+## ⚡ Earning XP & Base Level
 
-Your user level scales linearly based on cumulative XP:
+Every verified action on MyBase awards XP and Bolts, advancing your **Base Level** and unlocking new rewards along the Level Road:
 
-$$\text{Level} = \min\left(10, \left\lfloor \frac{\text{Total XP}}{200} \right\rfloor + 1\right)$$
-
-Advancing levels triggers native haptic vibration and unlocks exclusive profile rings, elevated gacha odds, and custom chat badges.
+| Action | Reward |
+| :--- | :--- |
+| 🚗 **Mint a Verified Vehicle** | XP + Garage Power Index (GPI) boost |
+| 🔧 **Log Verified Mods (Photo / Receipt)** | XP + OVR score increase |
+| 📈 **Upload Verified Dyno Sheet** | XP + Dyno Verified badge progress |
+| 🗺️ **Community Base Nav Reports** | XP + active driver streak |
+| 👥 **Join or Lead a Crew** | XP + Crew Tier progression |
+| 🔥 **Daily Login Streak** | Daily XP + Bolts auto-claim |
+| 💬 **Feed Posts, Forums & Reels** | XP + community engagement |
 
 ---
 
-## 🏅 The 37 Achievement Badges
+## 🏆 Prestige Ranks & Leaderboard
 
-MyBase tracks **37 unique milestone badges** categorized across 9 enthusiast domains:
+Your **Prestige Rank** reflects your cumulative standing on MyBase across builds, verified mods, and activity:
 
-1. **Foundation Badges:** First Ride, Garage Master, Key Holder, Daily Driven.
-2. **Builder Behavior:** Bolt-on Bandit, Fabricator, Boosted, Dyno Verified, Synergist.
-3. **Integrity & Trust:** 100% Verified Garage, Receipt Keeper, Clean Title.
-4. **Documentation:** Shutterbug, Sound Engineer (Exhaust audio recorded), Build Historian.
-5. **Advisor Intelligence:** AI Tuning Pioneer, Vision Scanner, CAD Master.
-6. **EV-Specific:** Voltage King, Silent Weapon, Kilowatt Collector.
-7. **Social & Group:** Crew Founder, Club Pillar, Meetup Host, Road Captain.
-8. **Collection Binder:** Materialist, Foil Enthusiast, Grail Seeker, Chroma Master.
-9. **Prestige & Leaderboard:** Top 100 Global, Local Hero (500-mile leader), Signature Builder.
+- **Rank Tiers**: Progress through **Bronze**, **Silver**, **Gold**, **Platinum**, **Diamond**, **Apex**, and **Icon** (with tiered divisions such as Icon I through Icon V).
+- **Prestige Milestones**: Reaching top divisions unlocks exclusive Prestige borders, animated profile rings, and podium placement on the global **Rankings** leaderboard.
+- **GPI (Garage Power Index)**: Your leaderboard console calculates your overall **GPI**, percentile rank, average vehicle **OVR**, and per-build GPI contribution across your entire garage.
+
+---
+
+## 🗂️ The Dex (Collector's Binder)
+
+Located inside **Profile -> Garage** (right below your Vehicle Cards and above Recent Comments), **The Dex** is your permanent collector's archive:
+
+- **Pulled Cosmetics & Skins**: Tracks every card frame, holographic shader, foil, background, and effect you have unboxed from **The Vault** and **Base Rips**.
+- **Completion Tracking**: Shows your collected items organized by rarity tier (Common, Uncommon, Rare, Epic, Legendary, Grail) so you can see what you own and what you are still hunting.
+- **Equip Anywhere**: Any unlocked item in The Dex can be equipped to your vehicle cards at any time.
+
+---
+
+## 🏅 Achievement Badges
+
+MyBase awards 3D metallic milestone badges displayed on your profile:
+
+- **OG First 10K**: Limited-edition Roman Nero Portoro black-and-gold marble medallion awarded to the first 10,000 members on MyBase.
+- **Base Ambassador**: Awarded to standout community leaders and early advocates.
+- **Keys in Hand**: Unlocked when you add a rental vehicle (such as Turo, Enterprise, Hertz, Avis, Sixt, or National) to MotoPal.
+- **Builder, Verification & Social Badges**: Covers First Ride, Garage Master, Dyno Verified, Receipt Keeper, Sound Engineer, Crew Founder, Meetup Host, Road Captain, Grail Seeker, and Top 100 Global.

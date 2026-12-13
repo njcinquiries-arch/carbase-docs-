@@ -105,7 +105,7 @@ Base Nav displays nearby active MyBase drivers anonymously on the map with vehic
 
 | Icon | Vehicle Category |
 | :---: | :--- |
-| <img src="../.gitbook/assets/pins/driver_cruiser.png" width="40" /> | **Cars & Trucks** (also displays your equipped MotoPal Buddy) |
+| <img src="../.gitbook/assets/pins/motopal_bot.jpg" width="40" style="border-radius: 50%;" /> | **Cars & Trucks** (displays your equipped MotoPal Buddy; defaults to MotoPal Bot) |
 | <img src="../.gitbook/assets/pins/driver_apex.png" width="40" /> | **Motorcycles** |
 | <img src="../.gitbook/assets/pins/driver_atv.png" width="40" /> | **ATVs & Off-Road** |
 | <img src="../.gitbook/assets/pins/driver_watercraft.png" width="40" /> | **Boats & Jet Skis** (only displayed on verified bodies of water) |

@@ -1,6 +1,6 @@
 # 🤖 Resident Automotive Advisor
 
-The **Resident Automotive Advisor** inside Carbase is an interactive intelligence assistant engineered specifically for car enthusiasts, builders, and tuners.
+The **Resident Automotive Advisor** inside MyBase is an interactive intelligence assistant engineered specifically for car enthusiasts, builders, and tuners.
 
 Equipped with real-time web search capabilities and deep awareness of your active garage, the Advisor acts as your personal virtual master mechanic.
 
@@ -11,7 +11,7 @@ Equipped with real-time web search capabilities and deep awareness of your activ
 The Advisor has direct access to specialized tools to provide context-aware responses:
 
 * **Garage Awareness (`getUserGarage`):** Automatically reads your active vehicle, verified modifications, baseline horsepower, torque, and drivetrain specs to calculate compatibility without you having to re-explain your setup.
-* **Community Intelligence (`searchCommunityBuilds`):** Queries thousands of verified builds across the Carbase platform to see what parts other owners of your platform are running.
+* **Community Intelligence (`searchCommunityBuilds`):** Queries thousands of verified builds across the MyBase platform to see what parts other owners of your platform are running.
 * **Smart App Routing (`getAppNavigation`):** Directs you straight to builder screens, card packs, or leaderboards when you're ready to execute on a build plan.
 * **Live Automotive Search:** Grounded with real-time web search to find current part listings, compatibility bulletins, and aftermarket pricing.
 
@@ -36,7 +36,7 @@ The Advisor has direct access to specialized tools to provide context-aware resp
 
 ## ⚡ Tier Limits
 
-| Feature | Free Tier | Carbase PRO ($4.99/mo) |
+| Feature | Free Tier | MyBase PRO ($4.99/mo) |
 |---|---|---|
 | **Daily Prompts** | Limited Daily Access | **Unlimited 24/7 Access** |
 | **Garage Memory** | Single Active Car | **Full Multi-Car Garage Context** |

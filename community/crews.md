@@ -1,6 +1,6 @@
 # 👥 Crews & Car Clubs
 
-**Crews** in Carbase are car clubs where builders connect, chat, share builds, and compete on crew leaderboards.
+**Crews** in MyBase are car clubs where builders connect, chat, share builds, and compete on crew leaderboards.
 
 ---
 
@@ -15,7 +15,7 @@ Tap the **+** quick-action menu and select **Start Crew** to open the crew creat
 * **Logo**: Choose from preset category logos or upload a custom square photo from your camera roll.
 * **Community Rules Agreement**: Founders must agree to enforce the 4 platform community rules before creating.
 
-> **Free tier:** Create 1 crew. **Carbase PRO ($4.99/mo):** Create unlimited crews.
+> **Free tier:** Create 1 crew. **MyBase PRO ($4.99/mo):** Create unlimited crews.
 
 ---
 

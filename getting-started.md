@@ -1,12 +1,12 @@
 # 🚀 Getting Started
 
-When you open Carbase for the first time, you'll set up your vehicle identity. There are three ways to do this:
+When you open MyBase for the first time, you'll set up your vehicle identity. There are three ways to do this:
 
 ***
 
 ## 1. 🔢 VIN Verification *(Recommended)*
 
-Enter your 17-character Vehicle Identification Number. Carbase cross-references licensed automotive databases to pull your factory specs, trim details, recall history, and baseline configuration.
+Enter your 17-character Vehicle Identification Number. MyBase cross-references licensed automotive databases to pull your factory specs, trim details, recall history, and baseline configuration.
 
 **You can find your VIN:**
 
@@ -18,13 +18,13 @@ Enter your 17-character Vehicle Identification Number. Carbase cross-references 
 
 ## 2. 📷 Photo Scanner
 
-Point your camera at your vehicle or license plate. Carbase's AI vision will automatically detect your make, model, year, trim level, and available specs.
+Point your camera at your vehicle or license plate. MyBase's AI vision will automatically detect your make, model, year, trim level, and available specs.
 
 ***
 
 ## 3. ✍️ Manual Entry *(Not Recommended)*
 
-Enter your vehicle details manually — make, model, year, trim, and specs. This option is available if scanning or VIN lookup doesn't work, but may result in less accurate OVR Score calculations.
+Enter your vehicle details manually, make, model, year, trim, and specs. This option is available if scanning or VIN lookup doesn't work, but may result in less accurate OVR Score calculations.
 
 ***
 

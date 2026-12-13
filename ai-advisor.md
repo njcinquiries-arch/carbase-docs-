@@ -1,6 +1,6 @@
 # 🤖 AI Advisor
 
-The AI Advisor is your personal build consultant — trained on automotive data and calibrated to your specific vehicle, current mods, and goals.
+The AI Advisor is your personal build consultant, trained on automotive data and calibrated to your specific vehicle, current mods, and goals.
 
 ***
 
@@ -16,7 +16,7 @@ The AI Advisor is your personal build consultant — trained on automotive data 
 
 ## How to Use It
 
-Open the **AI Advisor** tab, type your question or goal — for example:
+Open the **AI Advisor** tab, type your question or goal, for example:
 
 > *"I want to add 50whp without touching the engine"*
 > *"Best suspension setup for track days on a stock 2020 WRX"*
@@ -30,7 +30,7 @@ The advisor responds with recommendations specific to your verified vehicle.
 | Plan         | Daily Prompts |
 | ------------ | ------------- |
 | Free         | 3 per day     |
-| Carbase Pro  | Unlimited     |
+| MyBase Pro  | Unlimited     |
 
 ***
 

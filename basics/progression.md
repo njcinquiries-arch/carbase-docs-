@@ -1,6 +1,6 @@
 # 📈 XP, Levels & Achievement Badges
 
-Carbase features a comprehensive gamification and progression ecosystem that rewards authentic building, mechanical documentation, and community participation.
+MyBase features a comprehensive gamification and progression ecosystem that rewards authentic building, mechanical documentation, and community participation.
 
 ---
 
@@ -32,7 +32,7 @@ Advancing levels triggers native haptic vibration and unlocks exclusive profile 
 
 ## 🏅 The 37 Achievement Badges
 
-Carbase tracks **37 unique milestone badges** categorized across 9 enthusiast domains:
+MyBase tracks **37 unique milestone badges** categorized across 9 enthusiast domains:
 
 1. **Foundation Badges:** First Ride, Garage Master, Key Holder, Daily Driven.
 2. **Builder Behavior:** Bolt-on Bandit, Fabricator, Boosted, Dyno Verified, Synergist.

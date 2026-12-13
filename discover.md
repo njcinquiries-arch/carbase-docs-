@@ -1,6 +1,6 @@
 # 🔭 Discover
 
-Discover is where you explore builds from the Carbase community and find vehicles that inspire you.
+Discover is where you explore builds from the MyBase community and find vehicles that inspire you.
 
 ***
 
@@ -24,7 +24,7 @@ Prefer to browse at a glance? Switch to **Grid View** to see multiple builds at 
 | Plan        | Daily Swipes |
 | ----------- | ------------ |
 | Free        | 5 per day    |
-| Carbase Pro | Unlimited    |
+| MyBase Pro | Unlimited    |
 
 ***
 

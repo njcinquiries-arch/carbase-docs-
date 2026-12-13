@@ -1,6 +1,6 @@
 # 🃏 3D Car Cards & Vehicle Profiles
 
-Your **Car Card** is your vehicle's digital identity inside Carbase — an interactive 3D trading card engineered with realistic shaders, dynamic physics, and comprehensive build telemetry.
+Your **Car Card** is your vehicle's digital identity inside MyBase, an interactive 3D trading card engineered with realistic shaders, dynamic physics, and comprehensive build telemetry.
 
 ---
 
@@ -8,14 +8,14 @@ Your **Car Card** is your vehicle's digital identity inside Carbase — an inter
 
 * **Physics & Gyroscope Tilt:** Powered by Three.js and Expo-GL. Drag to rotate your vehicle card in full 3D space; device gyroscope sensors shift light reflections realistically across the foil textures.
 * **Exhaust Sound Node:** Tap the audio waveform icon to play authenticated engine revs and exhaust sound clips recorded by the vehicle owner.
-* **Dyno & Performance Telemetry:** Inspect verified Wheel Horsepower, Torque curves, 0–60 mph benchmarks, and lateral G metrics.
+* **Dyno & Performance Telemetry:** Inspect verified Wheel Horsepower, Torque curves, 0, 60 mph benchmarks, and lateral G metrics.
 * **Universal Web Showcase (`/c/{cardId}`):** Share your build anywhere. Anyone can interact with your card on any mobile or desktop web browser without needing to download the app.
 
 ---
 
 ## 🛠️ The Modification Log & Verification Pipeline
 
-Every modification logged in Carbase builds a permanent, chronological timeline:
+Every modification logged in MyBase builds a permanent, chronological timeline:
 
 ```
 [ Factory Baseline ]  →  [ Stage 1 Cold Air Intake ]  →  [ Custom Dyno Tune ]  →  [ Coilovers ]
@@ -31,7 +31,7 @@ Every modification logged in Carbase builds a permanent, chronological timeline:
 ## 📸 Media Gallery
 
 * **Free Tier:** Showcase up to 2 high-res photos per vehicle.
-* **Carbase PRO ($4.99/mo):** Upload up to **9 high-definition photos** and **4 exhaust / track video clips**.
+* **MyBase PRO ($4.99/mo):** Upload up to **9 high-definition photos** and **4 exhaust / track video clips**.
 
 ---
 

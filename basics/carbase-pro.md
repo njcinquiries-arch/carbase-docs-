@@ -1,6 +1,6 @@
-# 💎 Carbase PRO Membership
+# 💎 MyBase PRO Membership
 
-**Carbase PRO** is the premium subscription tier designed for dedicated enthusiasts, multi-car owners, and competitive builders.
+**MyBase PRO** is the premium subscription tier designed for dedicated enthusiasts, multi-car owners, and competitive builders.
 
 ---
 
@@ -8,14 +8,14 @@
 
 * **Price:** **$4.99 / month**
 * **Billing Provider:** Apple In-App Purchases (iOS) / Google Play Billing (Android) managed seamlessly via RevenueCat integration.
-* **Product ID:** `ai.carbase.pro.monthly`
+* **Product ID:** `ai.mybase.pro.monthly`
 * **Free Trial & Guarantee:** Cancel anytime in your Apple ID / Google Play subscription settings with 1-tap purchase restoration.
 
 ---
 
-## 🚀 Plan Comparison: Free vs. Carbase PRO
+## 🚀 Plan Comparison: Free vs. MyBase PRO
 
-| Feature | Carbase Free | Carbase PRO ($4.99/mo) |
+| Feature | MyBase Free | MyBase PRO ($4.99/mo) |
 |---|---|---|
 | 🚗 **Active Showcase Card Slots** | 1 Active Card | **Multiple Multi-Car Showroom Slots** |
 | 🎁 **Free Daily Card Pack** | ❌ None | **Free Daily Silver Pack ($60/mo value)** |
@@ -29,4 +29,4 @@
 
 ## How to Upgrade
 
-Open your **Profile** or tap any locked PRO feature (such as adding a second vehicle) to launch the **Carbase PRO Paywall Sheet**. Confirm with FaceID / TouchID to unlock all PRO benefits immediately.
+Open your **Profile** or tap any locked PRO feature (such as adding a second vehicle) to launch the **MyBase PRO Paywall Sheet**. Confirm with FaceID / TouchID to unlock all PRO benefits immediately.

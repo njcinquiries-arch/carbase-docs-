@@ -8,7 +8,7 @@ Accessories are virtual items used to customize your Car Card. They are obtained
 
 | Type           | Description                                                  |
 | -------------- | ------------------------------------------------------------ |
-| 🖼️ Backgrounds  | The backdrop of your Car Card — from clean gradients to themed environments |
+| 🖼️ Backgrounds  | The backdrop of your Car Card, from clean gradients to themed environments |
 | 🔲 Frames       | Borders and edge styling around your card                    |
 | 🏅 Badges       | Icons and emblems displayed on your card                     |
 | 🎨 Stickers     | Decorative overlays and decals                               |
@@ -18,7 +18,7 @@ Accessories are virtual items used to customize your Car Card. They are obtained
 
 ## Managing Your Collection
 
-View all owned accessories from your **Profile → Collection** tab. Equip or swap accessories at any time — changes apply instantly to your Car Card across the platform.
+View all owned accessories from your **Profile → Collection** tab. Equip or swap accessories at any time, changes apply instantly to your Car Card across the platform.
 
 ***
 

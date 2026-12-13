@@ -1,6 +1,6 @@
 # 🎁 Card Packs & Gacha Mechanics
 
-**Card Packs** in Carbase are how you unlock premium 3D card materials, Skia holographic shaders, particle effects, and garage customization items.
+**Card Packs** in MyBase are how you unlock premium 3D card materials, Skia holographic shaders, particle effects, and garage customization items.
 
 ---
 
@@ -10,10 +10,10 @@ All purchases are processed securely through Apple In-App Purchase and Google Pl
 
 | Pack Tier | In-App Price | Drop Pool | Target Value |
 |---|---|---|---|
-| 🥈 **Silver Pack** | **$2.00** *(or Daily PRO Claim)* | Common, Uncommon, Rare Skins | Min $15 – Max $1,000 |
-| 🥇 **Gold Pack** | **$5.00** | Rare, Epic Material Shaders | Min $30 – Max $2,000 |
-| 🔴 **Ruby Pack** | **$10.00** | Epic, Legendary Holographic Foils | Min $75 – Max $5,000 |
-| 💎 **Diamond Pack** | **$20.00** | Guaranteed Legendary & Grail Shaders | Min $200 – Max $15,000 |
+| 🥈 **Silver Pack** | **$2.00** *(or Daily PRO Claim)* | Common, Uncommon, Rare Skins | Min $15, Max $1,000 |
+| 🥇 **Gold Pack** | **$5.00** | Rare, Epic Material Shaders | Min $30, Max $2,000 |
+| 🔴 **Ruby Pack** | **$10.00** | Epic, Legendary Holographic Foils | Min $75, Max $5,000 |
+| 💎 **Diamond Pack** | **$20.00** | Guaranteed Legendary & Grail Shaders | Min $200, Max $15,000 |
 
 ---
 

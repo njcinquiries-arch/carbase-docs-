@@ -1,6 +1,6 @@
 # 🏛️ The Mint • Collector Dex & Automotive Vault
 
-**The Mint** is Carbase's official collector economy, automotive dex, and trading hub. It brings digital collectible trading card culture to real-world automotive passion, allowing enthusiasts to collect, trade, and showcase iconic machines.
+**The Mint** is MyBase's official collector economy, automotive dex, and trading hub. It brings digital collectible trading card culture to real-world automotive passion, allowing enthusiasts to collect, trade, and showcase iconic machines.
 
 ---
 
@@ -17,7 +17,7 @@ The Mint serves as the central hub for automotive collectors across the communit
 
 ## 🃏 Minted Cards vs. Garage Cards: What's the Difference?
 
-Carbase features two distinct types of cards, each designed for a different purpose:
+MyBase features two distinct types of cards, each designed for a different purpose:
 
 | Feature | 🚗 Garage Car Cards | 💎 Minted Dex Cards |
 | :--- | :--- | :--- |
@@ -31,14 +31,14 @@ Carbase features two distinct types of cards, each designed for a different purp
 | **Marketplace** | Showcased on your public profile & Discover feed | Eligible for live Dex auctions, trading, and Base Bolts valuation |
 
 ### 🚗 Garage Car Cards (Your Personal Build)
-Your Garage Card is the digital twin of your personal build. It grows with your vehicle over time — as you install new performance parts, log receipts, record exhaust clips, and dyno test, your card's stats and OVR Score dynamically rise. You can equip custom unlockable frames, cosmetic finishes, and showcase accessories from your collection.
+Your Garage Card is the digital twin of your personal build. It grows with your vehicle over time, as you install new performance parts, log receipts, record exhaust clips, and dyno test, your card's stats and OVR Score dynamically rise. You can equip custom unlockable frames, cosmetic finishes, and showcase accessories from your collection.
 
 ### 💎 Minted Dex Cards (Collector Slabs)
 Minted Cards are authentic collector trading cards sealed in an official digital grading slab. They feature:
 * **Palette-Matched Borders:** The luminous border gradient and badge crest dynamically match the vehicle's paint and photo palette (e.g. *Rosso Corsa Red*, *Velocity Blue*, *Alpine Weissach*, *Waterfall Emerald*).
 * **Flippable Dual-Sided Slab:**
   * **Front Face:** High-impact vehicle photography with the official OVR Score crest in the top-right corner. The card face is free of distracting top-left text to maximize visual clarity.
-  * **Back Face:** Clean Intrinsic Baseline specs (Horsepower, Torque, Curb Weight, 0–60 / 60–130 mph) and verified detected modifications, omitting any redundant baseline clutter.
+  * **Back Face:** Clean Intrinsic Baseline specs (Horsepower, Torque, Curb Weight, 0, 60 / 60, 130 mph) and verified detected modifications, omitting any redundant baseline clutter.
 * **Graded Rarity Badge Below Card:** An official graded rarity pill sits directly below the card slab with a color-coded status dot and Title Case rarity label (`Common`, `Uncommon`, `Rare`, `Epic`, `Legendary`, `Mythic`).
 * **Collector Provenance:** Stamped with a unique serial identifier and the collector's handle.
 
@@ -54,7 +54,7 @@ Every car enters the Collector Dex at **Common** rarity. The sole path to rarity
 
 ## 🗂️ The Collector Dex Catalog
 
-The **Collector Dex** is the encyclopedia of vehicles in the Carbase ecosystem:
+The **Collector Dex** is the encyclopedia of vehicles in the MyBase ecosystem:
 
 * **Category Completion:** Track your collection progress across regional and cultural categories: *JDM Legends*, *Euro Precision*, *American Muscle*, *Supercars*, *Track Day Exotics*, and *Vintage Classics*.
 * **Interactive 3D Inspection:** Tap any card to flip between front artwork and the back intrinsic spec sheet with realistic physical lighting and metallic foil sheens.

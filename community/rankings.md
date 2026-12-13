@@ -1,6 +1,6 @@
 # 🏆 Rankings & Leaderboards
 
-The **Rankings** screen shows where your builds stand against the global Carbase community — across vehicle type, geography, and garage scope.
+The **Rankings** screen shows where your builds stand against the global MyBase community, across vehicle type, geography, and garage scope.
 
 ---
 
@@ -12,7 +12,7 @@ Switch between 5 filters to narrow the competition pool:
 |---|---|
 | 📍 **Local** | Builds within a 500-mile radius of your GPS location |
 | 🇺🇸 **National** | All public builds registered in your country |
-| 🌍 **Global** | Every public build on Carbase worldwide |
+| 🌍 **Global** | Every public build on MyBase worldwide |
 | ⛽ **Gas** | Combustion-engine vehicles only |
 | ⚡ **Electric** | Electric vehicles only |
 
@@ -21,9 +21,9 @@ Switch between 5 filters to narrow the competition pool:
 ## 🥇 Leaderboard Tab
 
 A 3D visual podium displays the **Top 3** builds:
-* 🥇 Gold podium — #1 ranked build
-* 🥈 Silver podium — #2 ranked build
-* 🥉 Bronze podium — #3 ranked build
+* 🥇 Gold podium, #1 ranked build
+* 🥈 Silver podium, #2 ranked build
+* 🥉 Bronze podium, #3 ranked build
 
 Positions **#4 through #15** are listed below showing: rank position, vehicle thumbnail, car name, owner handle (`@username`), and OVR Score.
 
@@ -35,13 +35,13 @@ View every OVR Score rank tier and see exactly where your vehicles land:
 
 | Tier | OVR Score Range | Description |
 |---|---|---|
-| ⚪ **Rookie** | 0 – 39 | Stock baseline, build just starting |
-| 🟢 **Amateur** | 40 – 54 | Light bolt-ons, initial modifications |
-| 🔵 **Contender** | 55 – 69 | Balanced street build |
-| 🟣 **Advanced** | 70 – 84 | Heavy mods, forced induction or full suspension |
-| 🟡 **Elite** | 85 – 94 | High-spec builds with strong multi-domain coherence |
-| 🔴 **Champion** | 95 – 100 | Master-tier, competition-grade builds |
-| ⭐ **Signature** | ∞ | *"Complete vision, beyond measurement"* — platform prestige |
+| ⚪ **Rookie** | 0, 39 | Stock baseline, build just starting |
+| 🟢 **Amateur** | 40, 54 | Light bolt-ons, initial modifications |
+| 🔵 **Contender** | 55, 69 | Balanced street build |
+| 🟣 **Advanced** | 70, 84 | Heavy mods, forced induction or full suspension |
+| 🟡 **Elite** | 85, 94 | High-spec builds with strong multi-domain coherence |
+| 🔴 **Champion** | 95, 100 | Master-tier, competition-grade builds |
+| ⭐ **Signature** | ∞ | *"Complete vision, beyond measurement"*, platform prestige |
 
 Each of your cars is placed in its corresponding tier visually on this tab.
 
@@ -65,7 +65,7 @@ Your **GPI** is the cumulative score across all vehicles in your garage. It dete
 
 ### Garage Vitals
 * Total Cars in Garage
-* **Build Precision** (Average Coherence % — how synergistically your mods work together)
+* **Build Precision** (Average Coherence %, how synergistically your mods work together)
 * Total Modifications Logged
 * Verified Parts Count
 

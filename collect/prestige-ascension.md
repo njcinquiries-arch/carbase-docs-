@@ -1,6 +1,6 @@
 # 🔨 Prestige & Card Ascension System
 
-The **Prestige & Card Ascension System** is Carbase's official card fusion and evolution engine. It solves duplicate card redundancy by enabling collectors to forge duplicate vehicles into their primary builds, permanently elevating their card rarity, performance rating (OVR), and market valuation.
+The **Prestige & Card Ascension System** is MyBase's official card fusion and evolution engine. It solves duplicate card redundancy by enabling collectors to forge duplicate vehicles into their primary builds, permanently elevating their card rarity, performance rating (OVR), and market valuation.
 
 ---
 
@@ -8,7 +8,7 @@ The **Prestige & Card Ascension System** is Carbase's official card fusion and e
 
 1. **Every Car Starts as Common:** All freshly spotted, minted, or acquired cars enter the Collector Dex at **Common** rarity (Tier 0). Supercars retain their high intrinsic performance ratings (e.g. 96 OVR for a Porsche GT3 RS), but their card rarity is grounded at Common until ascended.
 2. **Prestige is the Sole Engine of Rarity:** The **only way** to elevate a card from Common to Uncommon, Rare, Epic, Legendary, or Mythic is through the **Prestige Forge**.
-3. **Earned Prestige:** When a collector flexes an **Epic**, **Legendary**, or **Mythic** card on the Feed or Auction House, the community knows it was not simply spotted — it was forged by sacrificing multiple duplicates.
+3. **Earned Prestige:** When a collector flexes an **Epic**, **Legendary**, or **Mythic** card on the Feed or Auction House, the community knows it was not simply spotted, it was forged by sacrificing multiple duplicates.
 
 ---
 
@@ -52,6 +52,6 @@ When a user acquires a duplicate car of the same make or model, the system flags
 
 ## 🌐 Ecosystem Integration
 
-* **Public Activity Feed:** Ascensions broadcast to the live Carbase Ledger with customized mini token spec capsules (e.g. `@peak prestiged Porsche • +2 OVR • 2X Value`).
+* **Public Activity Feed:** Ascensions broadcast to the live MyBase Ledger with customized mini token spec capsules (e.g. `@peak prestiged Porsche • +2 OVR • 2X Value`).
 * **Auctions & Marketplace:** Ascended cards command premium valuation and bidding interest due to their boosted multipliers and high OVR scores.
 * **Scrap Vault:** Prestiged vehicles yield multiplied Base Bolt returns if ever liquidated in the Scrap Vault.

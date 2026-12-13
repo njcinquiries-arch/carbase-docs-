@@ -1,6 +1,6 @@
 # 👥 Crews
 
-Crews are Carbase's community groups — built for car people who want to connect beyond just sharing photos.
+Crews are MyBase's community groups, built for car people who want to connect beyond just sharing photos.
 
 ***
 
@@ -14,7 +14,7 @@ Browse available Crews from the **Community** tab and tap **Join**. Some Crews a
 
 ### 💬 Crew Chat
 
-Talk to members, share updates, hype builds, and coordinate — all within the Crew's dedicated chat.
+Talk to members, share updates, hype builds, and coordinate, all within the Crew's dedicated chat.
 
 ### 🚗 Build Sharing
 
@@ -32,6 +32,6 @@ Each Crew has an internal leaderboard ranking members by OVR Score. The higher y
 
 ***
 
-## 🔮 Coming Soon — Crew vs. Crew
+## 🔮 Coming Soon, Crew vs. Crew
 
 We're developing a **Crew vs. Crew card game mode** where Crews can compete head-to-head using their Car Cards. This feature is in development and will be announced when it's ready.

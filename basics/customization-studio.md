@@ -1,12 +1,12 @@
 # 🎨 Customization & 3D Styling
 
-The **Customization & 3D Styling** tools in Carbase allow you to personalize your 3D Car Card, making your vehicle's digital identity unique and visually striking.
+The **Customization & 3D Styling** tools in MyBase allow you to personalize your 3D Car Card, making your vehicle's digital identity unique and visually striking.
 
 ---
 
 ## 🃏 3D Card Materials & Holographic Skins
 
-Carbase features **22 distinct material skins** rendered using real-time Skia 2D shaders and Three.js 3D physics:
+MyBase features **22 distinct material skins** rendered using real-time Skia 2D shaders and Three.js 3D physics:
 
 | Rarity Tier | Material Skins & Shaders |
 |---|---|

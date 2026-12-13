@@ -1,6 +1,6 @@
 # 🔭 Discover & Explore Builds
 
-The **Discover** tab in Carbase is the global showroom and exploration engine for community builds, live leaderboards, and real-world automotive events.
+The **Discover** tab in MyBase is the global showroom and exploration engine for community builds, live leaderboards, and real-world automotive events.
 
 ---
 
@@ -16,7 +16,7 @@ Easily explore builds across the platform using multi-faceted filters:
 
 ## 📅 Curated Real-World Automotive Events
 
-Carbase actively aggregates upcoming automotive events, including:
+MyBase actively aggregates upcoming automotive events, including:
 * **National Collector Auctions:** Barrett-Jackson, Mecum Auctions, RM Sotheby's.
 * **Auto Shows & Expos:** SEMA Show, Tokyo Auto Salon, Goodwood Festival of Speed, local Cars & Coffee meets.
 * **Track Days & Time Attack Competitions:** High-performance driving events and autocross schedules.

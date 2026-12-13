@@ -1,12 +1,12 @@
 # 🪟 Liquid Glass & Intrinsic Component Architecture
 
-CarBase combines Apple SwiftUI native views with React Native to create an ultra-tactile, fluid, and modern automotive interface. This document outlines the core UI components, glassmorphism systems, and layout ergonomics implemented across the platform.
+MyBase combines Apple SwiftUI native views with React Native to create an ultra-tactile, fluid, and modern automotive interface. This document outlines the core UI components, glassmorphism systems, and layout ergonomics implemented across the platform.
 
 ---
 
 ## 💎 Native Apple SwiftUI Liquid Glass
 
-Where supported on iOS 16+, CarBase leverages native SwiftUI glass containers (`@expo/ui/swift-ui`):
+Where supported on iOS 16+, MyBase leverages native SwiftUI glass containers (`@expo/ui/swift-ui`):
 
 * **Interactive Material Response:** Utilizes `glassEffect({ glass: { variant: 'regular', interactive: true }, shape: 'capsule' })` for physical light refraction and dynamic blur.
 * **Hybrid Host Integration:** Mounts SwiftUI buttons inside lightweight `Host` boundaries with explicit dimensions to guarantee tactile responsiveness and zero layout clipping.
@@ -46,7 +46,7 @@ In the profile hero identity card and Crew affiliation drawer, crew rankings are
 
 ## 🌅 Atmospheric Banner Dissolve & Horizon Bleed
 
-To eliminate harsh rectangular borders where the hero banner meets the dark profile body, CarBase employs a multi-stop atmospheric dissolve system:
+To eliminate harsh rectangular borders where the hero banner meets the dark profile body, MyBase employs a multi-stop atmospheric dissolve system:
 
 1. **Top Status Scrim:** Dark gradient overlay (`rgba(0,0,0,0.65)` to `transparent`) ensuring Dynamic Island, clock, and battery icons remain legible.
 2. **Deep Bottom Dissolve Gradient:** Spans 135pt up the banner with quadratic alpha easing (`rgba(5, 5, 7, 0.03)` → `0.15` → `0.42` → `0.74` → `0.94` → `#050507`), ensuring the bottom pixel matches the background with 100% color accuracy.
@@ -68,7 +68,7 @@ Profiles feature a streamlined horizontal tab bar with tactile switching and dee
 
 ## 🛍️ Unified Shop & Base Bolts Store
 
-The CarBase Shop modal (`app/shop-modal.tsx`) utilizes a unified, continuous vertical scroll architecture:
+The MyBase Shop modal (`app/shop-modal.tsx`) utilizes a unified, continuous vertical scroll architecture:
 
 1. **Header Navigation:** Pinned safe-area navigation with user balance badge, gift modal access, and close controls.
 2. **Horizontal Rip Packs Carousel:** Inertial roulette carousel displaying Silver, Gold, Ruby, and Diamond card packs with dynamic physics.

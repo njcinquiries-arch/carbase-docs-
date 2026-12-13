@@ -1,6 +1,6 @@
 # 📲 Car Codes & Physical Windshield Decals
 
-**Car Codes** in Carbase bridge your physical vehicle in the real world directly with your digital 3D showcase profile via custom physical decals and instant web deep links.
+**Car Codes** in MyBase bridge your physical vehicle in the real world directly with your digital 3D showcase profile via custom physical decals and instant web deep links.
 
 ---
 
@@ -24,7 +24,7 @@ Physical Windshield Sticker
            ↓
    Scanned via Camera
            ↓
-   Opens Universal Web Link: https://carbaseapp.com/c/{cardId}
+   Opens Universal Web Link: https://mybaseapp.com/c/{cardId}
            ↓
    Full Interactive 3D Showcase Card Renders
 ```
@@ -36,5 +36,5 @@ Opens instantly in Safari, Chrome, or any mobile browser showing:
 * Full modification timeline and installation proof photos
 * Exhaust note audio player
 
-### 2. Viewers with Carbase Installed
+### 2. Viewers with MyBase Installed
 Instantly deep-links into the native application to allow following the build, saving to collection binders, or sending crew invitations.

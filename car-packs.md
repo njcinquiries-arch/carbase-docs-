@@ -1,6 +1,6 @@
 # 🎁 Car Packs
 
-Car Packs are the fastest way to collect accessories for your Car Card. Each pack contains randomized virtual items — backgrounds, frames, badges, stickers, and effects — used to customize how your vehicle appears on the platform.
+Car Packs are the fastest way to collect accessories for your Car Card. Each pack contains randomized virtual items, backgrounds, frames, badges, stickers, and effects, used to customize how your vehicle appears on the platform.
 
 Packs are purchased via Apple Pay or any payment method supported by Apple In-App Purchase. **All sales are final.**
 
@@ -66,6 +66,6 @@ The rarest pack on the platform.
 ## Important Notes
 
 * All pack contents are virtual and non-transferable
-* Duplicate items may appear — no duplicate protection at this time
+* Duplicate items may appear, no duplicate protection at this time
 * Pack contents cannot be refunded once opened
-* Carbase does not guarantee specific items from any pack
+* MyBase does not guarantee specific items from any pack

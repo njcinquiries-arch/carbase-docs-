@@ -19,10 +19,10 @@ Pick the pathway that fits your situation:
 ## Step 2: Photo & Exhaust Audio (All Methods)
 
 Upload or capture your vehicle's hero photo:
-* **Gallery** or **Camera** — your photo becomes the face of your 3D Car Card.
+* **Gallery** or **Camera**, your photo becomes the face of your 3D Car Card.
 * A live preview of your card renders in real time as you select an image.
 
-**Optional — Record Your Exhaust Note:**
+**Optional, Record Your Exhaust Note:**
 * 🎙️ **Record Engine Live**: Start recording with the in-app mic. A real-time animated waveform visualizes your audio as you record. Playback, re-record, or delete before saving.
 * 📁 **Upload Audio File**: Import an existing `.mp3`, `.wav`, or `.m4a` clip from your device.
 
@@ -45,7 +45,7 @@ A **"Verify Instantly with VIN"** shortcut also appears during database entry to
 Searchable dropdown modals guide you through:
 **Make → Model → Year → Trim → Drivetrain**
 
-Optionally add a custom **Car Name** (e.g. *"Project Midnight"*, up to 24 characters) — displayed across your card and profile.
+Optionally add a custom **Car Name** (e.g. *"Project Midnight"*, up to 24 characters), displayed across your card and profile.
 
 ### Manual Mode
 Type Make, Model, Year, Trim, and select Powertrain (Combustion / EV) and Drivetrain chips. Hit **"Verify with AI"** to cross-reference your entered specs against live automotive databases (Edmunds, MotorTrend, Car and Driver) for plausibility validation.
@@ -55,13 +55,13 @@ Type Make, Model, Year, Trim, and select Powertrain (Combustion / EV) and Drivet
 ## Step 4: Performance Specifications
 
 * **Database / VIN builds**: OEM factory specs auto-fill (marked with their source: `OEM_DB`, `TEMPLATE`, or `USER_ENTERED`). These are immutable for verified builds.
-* **Manual builds**: Enter Engine/Motor configuration, Horsepower, Torque (lb-ft), Curb Weight (lbs), and 0–60 mph time. A **live estimated OVR Score** calculates in real time as you type.
+* **Manual builds**: Enter Engine/Motor configuration, Horsepower, Torque (lb-ft), Curb Weight (lbs), and 0, 60 mph time. A **live estimated OVR Score** calculates in real time as you type.
 
 ---
 
 ## Step 5: Build Intent & Goals
 
-Before your card is minted, Carbase captures your intent so the AI Advisor can give targeted recommendations:
+Before your card is minted, MyBase captures your intent so the AI Advisor can give targeted recommendations:
 
 | Field | Options |
 |---|---|
@@ -71,4 +71,4 @@ Before your card is minted, Carbase captures your intent so the AI Advisor can g
 | **Budget Range** | $ · $$ · $$$ · $$$$ · Prefer not to say |
 | **Risk Preference** | Conservative · Moderate · Aggressive |
 
-Tap **Create Car Card** — your card is minted and you're taken to the interactive **Car Card Tutorial** to learn gyroscope tilt, foil interactions, and sharing.
+Tap **Create Car Card**, your card is minted and you're taken to the interactive **Car Card Tutorial** to learn gyroscope tilt, foil interactions, and sharing.

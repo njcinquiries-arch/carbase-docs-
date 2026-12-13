@@ -1,6 +1,6 @@
 # Table of contents
 
-* [🏁 Welcome to Carbase](README.md)
+* [🏁 Welcome to MyBase](README.md)
 
 ## BASICS
 
@@ -9,14 +9,14 @@
 * [🗂️ Your Car Detail Page](basics/car-detail.md)
 * [🔧 Logging Modifications](basics/add-mod.md)
 * [⭐ OVR Score & Rating Engine](basics/ovr-score.md)
-* [🗺️ Base Maps Navigation](basics/base-maps.md)
+* [🗺️ Base Nav & Creator Studio](basics/base-maps.md)
 * [🤖 Resident Automotive Advisor](basics/ai-advisor.md)
 * [🎨 Customization & 3D Styling](basics/customization-studio.md)
 * [🔐 The Vault & Card Pack Openings](basics/vault.md)
 * [📲 Car Codes & Windshield Decals](basics/qr-sticker.md)
 * [📈 XP, Levels & Badges](basics/progression.md)
 * [🪟 Liquid Glass & UI Architecture](basics/liquid-glass-components.md)
-* [💎 Carbase PRO](basics/carbase-pro.md)
+* [💎 MyBase PRO](basics/mybase-pro.md)
 
 ## COLLECT
 

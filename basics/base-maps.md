@@ -37,11 +37,8 @@ Tap the **Report** button to open the pin tray. Base Nav supports two fast ways 
 | <img src="../.gitbook/assets/pins/bad_weather.png" width="44" /> | **Bad Weather** | Storms, flooding, fog, or icy road conditions. |
 | <img src="../.gitbook/assets/pins/animal.png" width="44" /> | **Animal** | Wildlife or animals spotted on or crossing the road. |
 | <img src="../.gitbook/assets/pins/roadside_help.png" width="44" /> | **Roadside Help** | Driver requesting tow help, mechanic info, or nearby community support. |
-| <img src="../.gitbook/assets/pins/gas_prices.png" width="44" /> | **Gas Prices** | Live community-reported fuel station pricing (91/93/E85/Diesel). |
 | <img src="../.gitbook/assets/pins/flock_cams.png" width="44" /> | **Flock / ALPR Camera** | Active fixed traffic or license-plate reader camera. |
-| <img src="../.gitbook/assets/pins/flock_cams_muted.png" width="44" /> | **Muted Flock Camera** | Dimmed or muted ALPR camera marker when camera alerts are silenced. |
 | <img src="../.gitbook/assets/pins/meet.png" width="44" /> | **Car Meet / Event** | Active community meet, cruise, or crew event. |
-| <img src="../.gitbook/assets/pins/technical_error.png" width="44" /> | **Map Issue** | Report a missing road, incorrect turn, or map data error. |
 
 ---
 
